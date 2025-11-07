@@ -1,0 +1,11 @@
+{
+  "name": "smw-sitemaps",
+  "version": "1.0.0",
+  "scripts": {
+    "generate": "node generate-sitemaps.js"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^4.4.0",
+    "node-fetch": "^2.6.12"
+  }
+}
